@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jazz Saxophone — Free Jazz Saxophone Classics</title>
-<meta name="description" content="A player and list of free jazz saxophone recordings — Coleman Hawkins, Charlie Parker, John Coltrane, Paul Desmond, Lester Young and more, streamed free from the Internet Archive.">
+<title>JJ Bui — Piano | JJ Jun Li Bui 白立君</title>
+<meta name="description" content="JJ Jun Li Bui (白立君), Canadian pianist from Toronto — 6th prize at the 2021 Chopin Competition. Watch his Chopin performances on YouTube.">
 <style>
   :root{--bg:#0f0e17;--card:#1a1930;--card2:#232244;--gold:#d4af6a;--gold2:#e8c987;--text:#f4f1e8;--muted:#a9a6c2;--line:#2e2d4d}
   *{box-sizing:border-box}
@@ -13,28 +13,22 @@
   .eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:12px;font-family:Arial,sans-serif}
   h1{font-size:clamp(36px,6vw,60px);margin:12px 0 8px;line-height:1.05;font-weight:400}
   h1 span{color:var(--gold);font-style:italic}
-  p.sub{color:var(--muted);font-family:Arial,sans-serif;font-size:16px;line-height:1.6;max-width:640px;margin:0 auto}
+  p.sub{color:var(--muted);font-family:Arial,sans-serif;font-size:16px;line-height:1.6;max-width:680px;margin:0 auto}
   main{max-width:960px;margin:0 auto;padding:24px 20px 64px}
   .player{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
-  .now{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-  .cover{width:120px;height:120px;border-radius:50%;background:#17162b;border:1px solid var(--gold);flex:0 0 auto;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:52px;line-height:1}
-  .nowinfo{flex:1;min-width:220px}
-  .nowinfo h2{margin:0 0 4px;font-size:26px;font-weight:400}
-  .nowinfo p{margin:0;color:var(--muted);font-family:Arial,sans-serif}
+  .now h2{margin:0 0 4px;font-size:26px;font-weight:400}
+  .now p{margin:0;color:var(--muted);font-family:Arial,sans-serif}
   .badge{display:inline-block;margin-top:10px;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.08em;color:var(--gold2);border:1px solid var(--gold);border-radius:999px;padding:5px 12px}
-  .controls{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap}
+  .video{margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+  .video iframe{width:100%;height:480px;border:0;display:block}
+  .controls{display:flex;align-items:center;gap:14px;margin-top:20px;flex-wrap:wrap}
   button{cursor:pointer;border:0;background:transparent;font-family:Arial,sans-serif}
-  /* Elegant round outline buttons — no solid yellow fill */
   .icon-btn{display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--gold);border-radius:50%;color:var(--gold);background:transparent;transition:background .2s ease,color .2s ease,transform .15s ease,box-shadow .2s ease}
   .icon-btn:hover{background:var(--gold);color:#14101f;box-shadow:0 0 0 4px rgba(212,175,106,.15)}
   .icon-btn:active{transform:scale(.96)}
   .icon-btn svg{display:block}
-  .play{width:64px;height:64px}
   .skip{width:44px;height:44px;border-color:#4a4878;color:var(--muted)}
   .skip:hover{border-color:var(--gold);color:#14101f}
-  .progress{flex:1;min-width:160px;height:4px;background:#2e2d4d;border-radius:99px;overflow:hidden;cursor:pointer}
-  .progress i{display:block;height:100%;width:0%;background:var(--gold)}
-  .time{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;white-space:nowrap}
   .note{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;line-height:1.6;margin-top:14px}
   .list{margin-top:28px}
   .list h2{font-size:24px;margin:0 0 4px;font-weight:400}
@@ -48,75 +42,66 @@
   .tinfo span{color:var(--muted);font-size:13px}
   .tag{font-size:12px;color:var(--gold2);border:1px solid #4a3f1e;background:#241d0e;border-radius:999px;padding:4px 8px;white-space:nowrap}
   .tplay{width:44px;height:44px;flex:0 0 auto}
+  .bio{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+  .bio h2{margin:0 0 10px;font-size:22px;font-weight:400}
+  .bio p{color:var(--muted);font-family:Arial,sans-serif;line-height:1.7;margin:0 0 10px}
   footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-family:Arial,sans-serif;font-size:13px;text-align:center;line-height:1.6}
   a{color:var(--gold2)}
-  @media(max-width:560px){.cover{width:84px;height:84px;font-size:36px}.tag{display:none}}
+  @media(max-width:560px){.video iframe{height:260px}.tag{display:none}}
 </style>
 </head>
 <body>
 <header>
-  <div class="eyebrow">Jazz Saxophone</div>
-  <h1>Free <span>Jazz Saxophone</span><br>Classics</h1>
-  <p class="sub">Classic saxophone recordings, free to stream from the Internet Archive — Coleman Hawkins, Charlie Parker, John Coltrane, Paul Desmond, Lester Young and more. Tap a track to hear it, in full.</p>
+  <div class="eyebrow">Piano · Toronto, Canada</div>
+  <h1>JJ Bui <span>白立君</span></h1>
+  <p class="sub">JJ Jun Li Bui — Canadian pianist from Toronto. Sixth Prize at the 18th International Fryderyk Chopin Piano Competition in Warsaw, 2021, at age 17, the youngest finalist. Watch his Chopin performances below, free on YouTube.</p>
 </header>
 <main>
   <section class="player" aria-label="Player">
     <div class="now">
-      <div class="cover" id="cover" aria-hidden="true">&#9834;</div>
-      <div class="nowinfo">
-        <h2 id="nowTitle">Body and Soul</h2>
-        <p id="nowArtist">Coleman Hawkins — tenor sax · 1939</p>
-        <span class="badge" id="nowTag">Tenor sax · the classic ballad</span>
-      </div>
+      <h2 id="nowTitle">Ballade No. 1 in G minor, Op. 23</h2>
+      <p id="nowArtist">Chopin · CBC Piano Hero, 2016 · age 11</p>
+      <span class="badge" id="nowTag">YouTube · free to watch</span>
+    </div>
+    <div class="video" id="videoBox">
+      <iframe id="yt" src="https://www.youtube.com/embed/4xUUGTJIqFM" title="JJ Bui — Chopin Ballade No. 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <div class="controls">
-      <button class="icon-btn skip" id="prevBtn" aria-label="Previous track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20 9 12l10-8v16z"/><path d="M5 19V5"/></svg></button>
-      <button class="icon-btn play" id="playBtn" aria-label="Play or pause"><svg id="playIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></button>
-      <button class="icon-btn skip" id="nextBtn" aria-label="Next track"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 4 10 8-10 8V4z"/><path d="M19 5v14"/></svg></button>
-      <div class="progress" id="progress"><i id="bar"></i></div>
-      <span class="time"><span id="cur">0:00</span> / <span id="dur">0:00</span></span>
+      <button class="icon-btn skip" id="prevBtn" aria-label="Previous video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20 9 12l10-8v16z"/><path d="M5 19V5"/></svg></button>
+      <button class="icon-btn skip" id="nextBtn" aria-label="Next video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 4 10 8-10 8V4z"/><path d="M19 5v14"/></svg></button>
+      <span class="note" style="margin:0" id="status">Tap a performance below to watch it here. No MP3 download — these are YouTube videos, free to watch.</span>
     </div>
-    <audio id="audio" preload="metadata"></audio>
-    <p class="note" id="status">Free full recordings from the Internet Archive (archive.org, “Jazz Classics” collection). Tap play to listen — no account, no preview limit.</p>
   </section>
 
   <section class="list">
-    <h2>The list — 12 essential tracks</h2>
-    <p>All free to stream, from the Internet Archive. Click any track to load it in the player above.</p>
+    <h2>Performances — watch on YouTube</h2>
+    <p>Click a performance to play it in the player above. The last one is an audio performance on From the Top — it opens on their site.</p>
     <div id="tracks"></div>
   </section>
 
+  <section class="bio">
+    <h2>About JJ Bui</h2>
+    <p>Born in Canada in 2004, JJ Jun Li Bui studied at the Phil and Eli Taylor Performance Academy of the Royal Conservatory of Music in Toronto, under Wang Li and Michael Berkovsky, and later at the Oberlin Conservatory under Dang Thai Son.</p>
+    <p>He won Sixth Prize at the 18th International Fryderyk Chopin Piano Competition in Warsaw in 2021, at 17, and Fourth Prize at the Hamamatsu International Piano Competition. His debut album, <i>Chopin: Piano Works</i>, was released in 2023 by the Fryderyk Chopin Institute.</p>
+    <p>Listen to more of his recordings on <a href="https://www.deezer.com/us/artist/195947247">Deezer</a>, or buy the album on <a href="https://www.prestomusic.com/classical/products/9439884--chopin-piano-works">Presto Music</a>.</p>
+  </section>
 </main>
 <footer>
-  Audio: free recordings from the Internet Archive, <a href="https://archive.org/details/JazzClassics">archive.org/details/JazzClassics</a>. All songs belong to their artists and labels. The track list follows the saxophone classics in <a href="https://jazzsongs.org/jazz-songs-saxophone">jazzsongs.org — Saxophone Jazz Songs</a> and <a href="https://saxschoolonline.com/articles/famous-jazz-saxophone-songs-top-10/">Sax School — Famous Jazz Saxophone Songs</a>, using the free recordings available for each artist.
+  Videos are on YouTube, linked from Steinway, CBC Music, the Chopin Institute and From the Top. All performances belong to JJ Bui and their owners.
 </footer>
 
 <script>
-const ARCHIVE_BASE = 'https://archive.org/download/JazzClassics/';
-const PLAY_SVG = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>';
-const PAUSE_SVG = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
 const TRACKS = [
-  {title:"Body and Soul", artist:"Coleman Hawkins", sax:"tenor", year:1939, note:"Tenor sax · the classic ballad", album:"Body and Soul", file:"022  Coleman Hawkins - Body And Soul.mp3"},
-  {title:"Ghost of a Chance", artist:"Lester Young", sax:"tenor", year:1939, note:"Tenor sax · warm and lyrical", album:"Ghost of a Chance", file:"023  Lester Young - Ghost Of A Chance.mp3"},
-  {title:"Groovin' High", artist:"Charlie Parker", sax:"alto", year:1945, note:"Alto sax · bebop", album:"Groovin' High", file:"030  Charlie Parker - Groovin' High.mp3"},
-  {title:"Out of This World", artist:"John Coltrane", sax:"tenor", year:1962, note:"Tenor sax · hard bop", album:"Out of This World", file:"039  John Coltrane - Out Of This world.mp3"},
-  {title:"All Through the Night", artist:"Paul Desmond", sax:"alto", year:1961, note:"Alto sax · cool and smooth", album:"All Through the Night", file:"041  Paul Desmond - All Through The Night.mp3"},
-  {title:"Recorda Me", artist:"Joe Henderson", sax:"tenor", year:1963, note:"Tenor sax · bossa groove", album:"Recorda Me", file:"048  Joe Henderson - Recorda Me.mp3"},
-  {title:"Footprints", artist:"Wayne Shorter", sax:"tenor", year:1966, note:"Tenor sax · modal classic", album:"Footprints", file:"050  Wayne Shorter - Footprints.mp3"},
-  {title:"Five Will Get You Ten", artist:"Jackie McLean", sax:"alto", year:1962, note:"Alto sax · hard bop", album:"Five Will Get You Ten", file:"057  Jackie McLean - Five Will Get You Ten.mp3"},
-  {title:"Maple Leaf Rag", artist:"Sydney Bechet", sax:"soprano", year:1932, note:"Soprano sax · early jazz", album:"Maple Leaf Rag", file:"013  Sydney Bechet - Maple Leaf Rag.mp3"},
-  {title:"Singin' the Blues", artist:"Frankie Trumbauer", sax:"C-melody sax", year:1927, note:"C-melody sax · early jazz", album:"Singin' the Blues", file:"020  Franckie Trumbauer & His Orchestra - Singin' The Blues.mp3"},
-  {title:"No Room for Squares", artist:"Hank Mobley", sax:"tenor", year:1963, note:"Tenor sax · hard bop", album:"No Room for Squares", file:"063  Hank Mobley - No Room For Squares.mp3"},
-  {title:"Straight Life", artist:"Art Pepper", sax:"alto", year:1957, note:"Alto sax · West Coast jazz", album:"Straight Life", file:"068  Art Pepper - Straight Life.mp3"}
+  {title:"Ballade No. 1 in G minor, Op. 23", artist:"Chopin", detail:"CBC Piano Hero, 2016 · age 11", tag:"YouTube", yt:"4xUUGTJIqFM"},
+  {title:"Ballade No. 1 in G minor, Op. 23", artist:"Chopin", detail:"Professional video · Montreal · age 11", tag:"YouTube", yt:"z-TAbFCwepM"},
+  {title:"Nocturne in D-flat Major, Op. 27 No. 2", artist:"Chopin", detail:"CBC / Radio-Canada Studio 12 · age 11", tag:"YouTube", yt:"D5N6AJ3w1vU"},
+  {title:"Etude in E Major, Op. 10 No. 3 — “Tristesse”", artist:"Chopin", detail:"Chopin Competition, Warsaw 2021", tag:"YouTube", yt:"Gx1F7XkBoog"},
+  {title:"Ballade No. 2 in F Major, Op. 38", artist:"Chopin", detail:"Chopin Competition semi-final, Warsaw 2021", tag:"YouTube", yt:"sRok9z3zi7k"},
+  {title:"Ballade No. 4 in F minor, Op. 52", artist:"Chopin", detail:"From the Top Show 374 · age 14 · audio", tag:"Link", url:"https://fromthetop.org/musician/j-j-jun-li-bui/"}
 ];
-const audio = document.getElementById('audio');
-const playBtn = document.getElementById('playBtn');
-const playIcon = document.getElementById('playIcon');
+const yt = document.getElementById('yt');
 const statusEl = document.getElementById('status');
 let current = 0;
-
-function fmt(s){ if(!isFinite(s)) return '0:00'; s=Math.floor(s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
-function setIcon(playing){ const el = document.getElementById('playIcon'); if(!el) return; el.outerHTML = (playing ? PAUSE_SVG : PLAY_SVG).replace('<svg', '<svg id="playIcon"'); }
 
 function renderList(){
   const box = document.getElementById('tracks');
@@ -126,46 +111,32 @@ function renderList(){
     b.className = 'track' + (i===current ? ' active' : '');
     b.innerHTML = '<span class="num">'+(i+1)+'</span><span class="tinfo"><b></b><span></span></span><span class="tag"></span><span class="icon-btn tplay" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>';
     b.querySelector('b').textContent = t.title;
-    b.querySelector('.tinfo span').textContent = t.artist + ' · ' + t.sax + ' · ' + t.year + ' · ' + t.album;
-    b.querySelector('.tag').textContent = t.note;
-    b.onclick = ()=> select(i, true);
+    b.querySelector('.tinfo span').textContent = t.artist + ' · ' + t.detail;
+    b.querySelector('.tag').textContent = t.tag;
+    b.onclick = ()=> select(i);
     box.appendChild(b);
   });
 }
 
-function select(i, autoplay){
+function select(i){
   current = i;
   const t = TRACKS[i];
   document.getElementById('nowTitle').textContent = t.title;
-  document.getElementById('nowArtist').textContent = t.artist + ' — ' + t.sax + ' sax · ' + t.year;
-  document.getElementById('nowTag').textContent = t.note;
+  document.getElementById('nowArtist').textContent = t.artist + ' · ' + t.detail;
+  document.getElementById('nowTag').textContent = t.tag === 'YouTube' ? 'YouTube · free to watch' : 'Opens on From the Top';
   renderList();
-  audio.src = ARCHIVE_BASE + encodeURIComponent(t.file);
-  statusEl.textContent = 'Now playing: ' + t.title + ' — ' + t.artist + '. Free full recording from the Internet Archive.';
-  if (autoplay) play();
+  if (t.yt){
+    yt.src = 'https://www.youtube.com/embed/' + t.yt + '?autoplay=1';
+    statusEl.textContent = 'Now playing: ' + t.title + ' — JJ Bui, on YouTube.';
+  } else {
+    statusEl.textContent = 'This one is audio on From the Top — opening it in a new tab.';
+    window.open(t.url, '_blank');
+  }
 }
 
-function play(){ audio.play().then(()=>{ setIcon(true); }).catch(()=>{ statusEl.textContent = 'Tap play again — browsers sometimes block autoplay with sound.'; }); }
-function pause(){ audio.pause(); setIcon(false); }
-
-playBtn.onclick = ()=>{ if (audio.paused) play(); else pause(); };
-document.getElementById('nextBtn').onclick = ()=> select((current+1)%TRACKS.length, true);
-document.getElementById('prevBtn').onclick = ()=> select((current-1+TRACKS.length)%TRACKS.length, true);
-audio.addEventListener('ended', ()=> select((current+1)%TRACKS.length, true));
-audio.addEventListener('pause', ()=> setIcon(false));
-audio.addEventListener('play', ()=> setIcon(true));
-audio.addEventListener('timeupdate', ()=>{
-  document.getElementById('bar').style.width = (audio.duration ? (audio.currentTime/audio.duration*100) : 0) + '%';
-  document.getElementById('cur').textContent = fmt(audio.currentTime);
-  document.getElementById('dur').textContent = fmt(audio.duration || 0);
-});
-audio.addEventListener('error', ()=>{ statusEl.textContent = 'This recording did not load from the Internet Archive — try the next track.'; });
-document.getElementById('progress').onclick = (e)=>{
-  const r = e.currentTarget.getBoundingClientRect();
-  if (audio.duration) audio.currentTime = (e.clientX - r.left)/r.width * audio.duration;
-};
+document.getElementById('nextBtn').onclick = ()=> select((current+1)%TRACKS.length);
+document.getElementById('prevBtn').onclick = ()=> select((current-1+TRACKS.length)%TRACKS.length);
 renderList();
-select(0, false);
 </script>
 </body>
 </html>
