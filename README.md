@@ -20,7 +20,6 @@ A simple website with a player and a list of free jazz saxophone recordings.
   10. Singin' the Blues — Frankie Trumbauer (C-melody sax, 1927)
   11. No Room for Squares — Hank Mobley (tenor, 1963)
   12. Straight Life — Art Pepper (alto, 1957)
-- A Spotify embed ("The Sound of Jazz Saxophone") for full songs.
 
 ## How playback works
 
