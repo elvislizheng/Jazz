@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jazz Saxophone — Most Popular Jazz Saxophone Classics</title>
+<meta name="description" content="A player and list of the most popular jazz saxophone songs of all time — Coltrane, Parker, Desmond, Hawkins, Getz, Rollins and more.">
+<style>
+  :root{--bg:#0f0e17;--card:#1a1930;--card2:#232244;--gold:#e8b64c;--gold2:#f5d67a;--text:#f4f1e8;--muted:#a9a6c2;--line:#2e2d4d}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(1200px 600px at 80% -10%,#2b2350 0%,var(--bg) 55%);color:var(--text);min-height:100vh}
+  header{max-width:960px;margin:0 auto;padding:48px 20px 8px;text-align:center}
+  .eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:12px;font-family:Arial,sans-serif}
+  h1{font-size:clamp(36px,6vw,60px);margin:12px 0 8px;line-height:1.05}
+  h1 span{color:var(--gold)}
+  p.sub{color:var(--muted);font-family:Arial,sans-serif;font-size:16px;line-height:1.6;max-width:640px;margin:0 auto}
+  main{max-width:960px;margin:0 auto;padding:24px 20px 64px}
+  .player{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+  .now{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .cover{width:120px;height:120px;border-radius:14px;background:#332f5e url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="68" x="50" font-size="52" text-anchor="middle">🎷</text></svg>') center/70% no-repeat;flex:0 0 auto;border:1px solid var(--line);object-fit:cover}
+  .nowinfo{flex:1;min-width:220px}
+  .nowinfo h2{margin:0 0 4px;font-size:26px}
+  .nowinfo p{margin:0;color:var(--muted);font-family:Arial,sans-serif}
+  .badge{display:inline-block;margin-top:10px;font-family:Arial,sans-serif;font-size:12px;color:#0f0e17;background:var(--gold);border-radius:999px;padding:4px 10px;font-weight:700}
+  .controls{display:flex;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap}
+  button{cursor:pointer;border:0;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+  .play{width:56px;height:56px;font-size:22px;background:var(--gold);color:#14101f}
+  .skip{width:44px;height:44px;font-size:18px;background:#2e2d4d;color:var(--text)}
+  .progress{flex:1;min-width:160px;height:8px;background:#2e2d4d;border-radius:99px;overflow:hidden;cursor:pointer}
+  .progress i{display:block;height:100%;width:0%;background:var(--gold)}
+  .time{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;white-space:nowrap}
+  .note{font-family:Arial,sans-serif;color:var(--muted);font-size:13px;line-height:1.6;margin-top:14px}
+  .list{margin-top:28px}
+  .list h2{font-size:24px;margin:0 0 4px}
+  .list p{color:var(--muted);font-family:Arial,sans-serif;margin:0 0 16px}
+  .track{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;color:var(--text);font-family:Arial,sans-serif}
+  .track:hover{border-color:var(--gold)}
+  .track.active{border-color:var(--gold);background:#2a2350}
+  .num{width:28px;text-align:center;color:var(--gold);font-weight:700;font-family:Georgia,serif}
+  .tinfo{flex:1;min-width:0}
+  .tinfo b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tinfo span{color:var(--muted);font-size:13px}
+  .tag{font-size:12px;color:var(--gold2);border:1px solid #4a3f1e;background:#241d0e;border-radius:999px;padding:4px 8px;white-space:nowrap}
+  .tplay{width:40px;height:40px;flex:0 0 auto;background:var(--gold);color:#14101f;font-size:15px}
+  .spotify{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+  .spotify h2{margin:0 0 6px;font-size:22px}
+  .spotify p{color:var(--muted);font-family:Arial,sans-serif;margin:0 0 14px;line-height:1.6}
+  .spotify iframe{width:100%;height:380px;border:0;border-radius:12px}
+  footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-family:Arial,sans-serif;font-size:13px;text-align:center;line-height:1.6}
+  a{color:var(--gold2)}
+  @media(max-width:560px){.cover{width:84px;height:84px}.tag{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">🎷 Jazz Saxophone</div>
+  <h1>Most Popular <span>Jazz Saxophone</span><br>Classics</h1>
+  <p class="sub">The saxophone songs every jazz fan should know — from Paul Desmond&rsquo;s cool alto on &ldquo;Take Five&rdquo; to Coltrane, Parker, Hawkins, Getz and Rollins. Tap a track to hear it.</p>
+</header>
+<main>
+  <section class="player" aria-label="Player">
+    <div class="now">
+      <img id="cover" class="cover" alt="Album cover">
+      <div class="nowinfo">
+        <h2 id="nowTitle">Take Five</h2>
+        <p id="nowArtist">The Dave Brubeck Quartet — Paul Desmond, alto sax · 1959</p>
+        <span class="badge" id="nowTag">Alto sax · 5/4 time</span>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="skip" id="prevBtn" aria-label="Previous">⏮</button>
+      <button class="play" id="playBtn" aria-label="Play or pause">▶</button>
+      <button class="skip" id="nextBtn" aria-label="Next">⏭</button>
+      <div class="progress" id="progress"><i id="bar"></i></div>
+      <span class="time"><span id="cur">0:00</span> / <span id="dur">0:30</span></span>
+    </div>
+    <audio id="audio" preload="none"></audio>
+    <p class="note" id="status">Loading 30-second previews… Previews are provided by Apple Music / iTunes — tap ▶ to play. For the full songs, use the Spotify playlist below.</p>
+  </section>
+
+  <section class="list">
+    <h2>The list — 12 essential tracks</h2>
+    <p>Ordered by how widely known and played each recording is. Click any track to load it in the player above.</p>
+    <div id="tracks"></div>
+  </section>
+
+  <section class="spotify">
+    <h2>Keep listening — full songs on Spotify</h2>
+    <p>Spotify&rsquo;s &ldquo;The Sound of Jazz Saxophone&rdquo; playlist. Sign in to Spotify for full tracks; without signing in you&rsquo;ll get previews there too.</p>
+    <iframe src="https://open.spotify.com/embed/playlist/4VrV2cOsoGbmH7IwsHfc7z?utm_source=generator" title="The Sound of Jazz Saxophone on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+  </section>
+</main>
+<footer>
+  Sources: the track list follows the rankings in <a href="https://jazzsongs.org/jazz-songs-saxophone">jazzsongs.org — Saxophone Jazz Songs</a> and <a href="https://saxschoolonline.com/articles/famous-jazz-saxophone-songs-top-10/">Sax School — Famous Jazz Saxophone Songs</a>. Audio previews come from the iTunes Search API. All songs belong to their artists and labels.
+</footer>
+
+<script>
+const TRACKS = [
+  {title:"Take Five", artist:"The Dave Brubeck Quartet", sax:"Paul Desmond · alto", year:1959, note:"Alto sax · 5/4 time", album:"Time Out"},
+  {title:"My Favorite Things", artist:"John Coltrane", sax:"John Coltrane · soprano", year:1961, note:"Soprano sax · modal waltz", album:"My Favorite Things"},
+  {title:"Giant Steps", artist:"John Coltrane", sax:"John Coltrane · tenor", year:1960, note:"Tenor sax · fast chord changes", album:"Giant Steps"},
+  {title:"Body and Soul", artist:"Coleman Hawkins", sax:"Coleman Hawkins · tenor", year:1939, note:"Tenor sax · the classic ballad", album:"Body and Soul"},
+  {title:"So What", artist:"Miles Davis", sax:"John Coltrane · tenor", year:1959, note:"Tenor sax · Kind of Blue", album:"Kind of Blue"},
+  {title:"The Girl from Ipanema", artist:"Stan Getz", sax:"Stan Getz · tenor", year:1964, note:"Tenor sax · bossa nova", album:"Getz/Gilberto"},
+  {title:"Yardbird Suite", artist:"Charlie Parker", sax:"Charlie Parker · alto", year:1946, note:"Alto sax · bebop", album:"Yardbird Suite"},
+  {title:"St. Thomas", artist:"Sonny Rollins", sax:"Sonny Rollins · tenor", year:1956, note:"Tenor sax · calypso groove", album:"Saxophone Colossus"},
+  {title:"Blue Train", artist:"John Coltrane", sax:"John Coltrane · tenor", year:1957, note:"Tenor sax · hard bop", album:"Blue Train"},
+  {title:"Naima", artist:"John Coltrane", sax:"John Coltrane · tenor", year:1960, note:"Tenor sax · lyrical ballad", album:"Giant Steps"},
+  {title:"A Love Supreme, Pt. I – Acknowledgement", artist:"John Coltrane", sax:"John Coltrane · tenor", year:1965, note:"Tenor sax · spiritual jazz", album:"A Love Supreme"},
+  {title:"Moanin'", artist:"Art Blakey", sax:"Jackie McLean · alto", year:1958, note:"Alto sax · hard bop anthem", album:"Moanin'"}
+];
+const audio = document.getElementById('audio');
+const playBtn = document.getElementById('playBtn');
+const statusEl = document.getElementById('status');
+let current = 0, previews = {};
+
+function fmt(s){ if(!isFinite(s)) return '0:00'; s=Math.floor(s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
+
+async function loadPreview(i){
+  const t = TRACKS[i];
+  if (previews[i]) return previews[i];
+  try{
+    const q = encodeURIComponent(t.title + ' ' + t.artist);
+    const r = await fetch('https://itunes.apple.com/search?term='+q+'&media=music&entity=song&limit=1');
+    const d = await r.json();
+    if (d.results && d.results[0] && d.results[0].previewUrl){
+      previews[i] = d.results[0];
+      return previews[i];
+    }
+  }catch(e){}
+  return null;
+}
+
+function renderList(){
+  const box = document.getElementById('tracks');
+  box.innerHTML = '';
+  TRACKS.forEach((t,i)=>{
+    const b = document.createElement('button');
+    b.className = 'track' + (i===current ? ' active' : '');
+    b.innerHTML = '<span class="num">'+(i+1)+'</span><span class="tinfo"><b></b><span></span></span><span class="tag"></span><span class="tplay">▶</span>';
+    b.querySelector('b').textContent = t.title;
+    b.querySelector('.tinfo span').textContent = t.artist + ' · ' + t.sax + ' · ' + t.year + ' · ' + t.album;
+    b.querySelector('.tag').textContent = t.note;
+    b.onclick = ()=> select(i, true);
+    box.appendChild(b);
+  });
+}
+
+async function select(i, autoplay){
+  current = i;
+  const t = TRACKS[i];
+  document.getElementById('nowTitle').textContent = t.title;
+  document.getElementById('nowArtist').textContent = t.artist + ' — ' + t.sax + ' · ' + t.year;
+  document.getElementById('nowTag').textContent = t.note;
+  renderList();
+  statusEl.textContent = 'Loading preview for “' + t.title + '”…';
+  const p = await loadPreview(i);
+  if (p){
+    audio.src = p.previewUrl;
+    if (p.artworkUrl100) document.getElementById('cover').src = p.artworkUrl100.replace('100x100bb.jpg','600x600bb.jpg');
+    statusEl.textContent = 'Preview ready — 30 seconds, via Apple Music. Full song: ' + t.artist + ' — ' + t.album + '.';
+    if (autoplay) play();
+  } else {
+    statusEl.textContent = 'No preview found for this track in iTunes right now — try the Spotify playlist below for the full song.';
+  }
+}
+
+function play(){ audio.play().then(()=>{ playBtn.textContent='⏸'; }).catch(()=>{ statusEl.textContent='Tap ▶ again to play — browsers sometimes block autoplay with sound.'; }); }
+function pause(){ audio.pause(); playBtn.textContent='▶'; }
+
+playBtn.onclick = ()=>{ if (audio.paused) play(); else pause(); };
+document.getElementById('nextBtn').onclick = ()=> select((current+1)%TRACKS.length, true);
+document.getElementById('prevBtn').onclick = ()=> select((current-1+TRACKS.length)%TRACKS.length, true);
+audio.addEventListener('ended', ()=> select((current+1)%TRACKS.length, true));
+audio.addEventListener('timeupdate', ()=>{
+  document.getElementById('bar').style.width = (audio.duration ? (audio.currentTime/audio.duration*100) : 0) + '%';
+  document.getElementById('cur').textContent = fmt(audio.currentTime);
+  document.getElementById('dur').textContent = fmt(audio.duration || 30);
+});
+document.getElementById('progress').onclick = (e)=>{
+  const r = e.currentTarget.getBoundingClientRect();
+  if (audio.duration) audio.currentTime = (e.clientX - r.left)/r.width * audio.duration;
+};
+renderList();
+select(0, false);
+</script>
+</body>
+</html>
