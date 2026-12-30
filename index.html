@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JJ Bui — Piano | JJ Jun Li Bui 白立君</title>
-<meta name="description" content="JJ Jun Li Bui (白立君), Canadian pianist from Toronto — 6th prize at the 2021 Chopin Competition. Watch his Chopin performances on YouTube.">
+<title>Lang Lang — Piano | 郎朗</title>
+<meta name="description" content="Lang Lang (郎朗) — watch his most popular piano performances free on YouTube: La Campanella, Chopin Nocturne, Rachmaninoff Concerto No. 2, Mozart and more.">
 <style>
   :root{--bg:#0f0e17;--card:#1a1930;--card2:#232244;--gold:#d4af6a;--gold2:#e8c987;--text:#f4f1e8;--muted:#a9a6c2;--line:#2e2d4d}
   *{box-sizing:border-box}
@@ -52,52 +52,51 @@
 </head>
 <body>
 <header>
-  <div class="eyebrow">Piano · Toronto, Canada</div>
-  <h1>JJ Bui <span>白立君</span></h1>
-  <p class="sub">JJ Jun Li Bui — Canadian pianist from Toronto. Sixth Prize at the 18th International Fryderyk Chopin Piano Competition in Warsaw, 2021, at age 17, the youngest finalist. Watch his Chopin performances below, free on YouTube.</p>
+  <div class="eyebrow">Piano · China</div>
+  <h1>Lang Lang <span>郎朗</span></h1>
+  <p class="sub">Lang Lang — one of the most famous pianists in classical music. Watch his most popular performances below, free on YouTube.</p>
 </header>
 <main>
   <section class="player" aria-label="Player">
     <div class="now">
-      <h2 id="nowTitle">Ballade No. 1 in G minor, Op. 23</h2>
-      <p id="nowArtist">Chopin · CBC Piano Hero, 2016 · age 11</p>
+      <h2 id="nowTitle">La Campanella</h2>
+      <p id="nowArtist">Liszt / Paganini · Solo recital</p>
       <span class="badge" id="nowTag">YouTube · free to watch</span>
     </div>
     <div class="video" id="videoBox">
-      <iframe id="yt" src="https://www.youtube.com/embed/4xUUGTJIqFM" title="JJ Bui — Chopin Ballade No. 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <iframe id="yt" src="https://www.youtube.com/embed/I1N_vnTmpiE" title="Lang Lang — Liszt La Campanella" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <div class="controls">
       <button class="icon-btn skip" id="prevBtn" aria-label="Previous video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20 9 12l10-8v16z"/><path d="M5 19V5"/></svg></button>
       <button class="icon-btn skip" id="nextBtn" aria-label="Next video"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 4 10 8-10 8V4z"/><path d="M19 5v14"/></svg></button>
-      <span class="note" style="margin:0" id="status">Tap a performance below to watch it here. No MP3 download — these are YouTube videos, free to watch.</span>
+      <span class="note" style="margin:0" id="status">Tap a performance below to watch it here. These are YouTube videos, free to watch.</span>
     </div>
   </section>
 
   <section class="list">
     <h2>Performances — watch on YouTube</h2>
-    <p>Click a performance to play it in the player above. The last one is an audio performance on From the Top — it opens on their site.</p>
+    <p>Click a performance to play it in the player above.</p>
     <div id="tracks"></div>
   </section>
 
   <section class="bio">
-    <h2>About JJ Bui</h2>
-    <p>Born in Canada in 2004, JJ Jun Li Bui studied at the Phil and Eli Taylor Performance Academy of the Royal Conservatory of Music in Toronto, under Wang Li and Michael Berkovsky, and later at the Oberlin Conservatory under Dang Thai Son.</p>
-    <p>He won Sixth Prize at the 18th International Fryderyk Chopin Piano Competition in Warsaw in 2021, at 17, and Fourth Prize at the Hamamatsu International Piano Competition. His debut album, <i>Chopin: Piano Works</i>, was released in 2023 by the Fryderyk Chopin Institute.</p>
-    <p>Listen to more of his recordings on <a href="https://www.deezer.com/us/artist/195947247">Deezer</a>, or buy the album on <a href="https://www.prestomusic.com/classical/products/9439884--chopin-piano-works">Presto Music</a>.</p>
+    <h2>About Lang Lang</h2>
+    <p>Lang Lang, born in Shenyang, China in 1982, is one of the most famous pianists in classical music. Hailed by the <i>New York Times</i> as “the hottest artist on the classical music planet”, he plays sold-out concerts all over the world, and was named one of the 100 most influential people in the world by <i>Time</i> magazine.</p>
+    <p>In 2024 he received a star on the Hollywood Walk of Fame, the first Asian pianist to receive one. More performances are on his <a href="https://www.youtube.com/@langlang">official YouTube channel</a> and on <a href="https://www.deutschegrammophon.com/en/artists/langlang/videos">Deutsche Grammophon</a>.</p>
   </section>
 </main>
 <footer>
-  Videos are on YouTube, linked from Steinway, CBC Music, the Chopin Institute and From the Top. All performances belong to JJ Bui and their owners.
+  Videos are on YouTube, from Lang Lang&rsquo;s official channel and Deutsche Grammophon. All performances belong to Lang Lang and their owners.
 </footer>
 
 <script>
 const TRACKS = [
-  {title:"Ballade No. 1 in G minor, Op. 23", artist:"Chopin", detail:"CBC Piano Hero, 2016 · age 11", tag:"YouTube", yt:"4xUUGTJIqFM"},
-  {title:"Ballade No. 1 in G minor, Op. 23", artist:"Chopin", detail:"Professional video · Montreal · age 11", tag:"YouTube", yt:"z-TAbFCwepM"},
-  {title:"Nocturne in D-flat Major, Op. 27 No. 2", artist:"Chopin", detail:"CBC / Radio-Canada Studio 12 · age 11", tag:"YouTube", yt:"D5N6AJ3w1vU"},
-  {title:"Etude in E Major, Op. 10 No. 3 — “Tristesse”", artist:"Chopin", detail:"Chopin Competition, Warsaw 2021", tag:"YouTube", yt:"Gx1F7XkBoog"},
-  {title:"Ballade No. 2 in F Major, Op. 38", artist:"Chopin", detail:"Chopin Competition semi-final, Warsaw 2021", tag:"YouTube", yt:"sRok9z3zi7k"},
-  {title:"Ballade No. 4 in F minor, Op. 52", artist:"Chopin", detail:"From the Top Show 374 · age 14 · audio", tag:"Link", url:"https://fromthetop.org/musician/j-j-jun-li-bui/"}
+  {title:"La Campanella", artist:"Liszt / Paganini", detail:"Solo recital · celebrated encore showpiece", tag:"YouTube", yt:"I1N_vnTmpiE"},
+  {title:"Nocturne, Op. 9 No. 1", artist:"Chopin", detail:"Duo with Gina Alice Redlinger", tag:"YouTube", yt:"8uwbV5CfdCQ"},
+  {title:"Piano Concerto No. 2 in C Minor", artist:"Rachmaninoff", detail:"Full performance · orchestral", tag:"YouTube", yt:"e-x01ddG0x4"},
+  {title:"Piano Concerto No. 24 in C Minor", artist:"Mozart", detail:"Orchestral performance", tag:"YouTube", yt:"f-k_qnmMDxg"},
+  {title:"Étude, Op. 10 No. 5", artist:"Chopin", detail:"Played with an orange", tag:"YouTube", yt:"oiziGLe1jBw"},
+  {title:"Sonata in D for Piano Four-Hands", artist:"Mozart", detail:"With Daniel Barenboim", tag:"YouTube", yt:"l1D5jTPKVL8"}
 ];
 const yt = document.getElementById('yt');
 const statusEl = document.getElementById('status');
@@ -123,15 +122,10 @@ function select(i){
   const t = TRACKS[i];
   document.getElementById('nowTitle').textContent = t.title;
   document.getElementById('nowArtist').textContent = t.artist + ' · ' + t.detail;
-  document.getElementById('nowTag').textContent = t.tag === 'YouTube' ? 'YouTube · free to watch' : 'Opens on From the Top';
+  document.getElementById('nowTag').textContent = 'YouTube · free to watch';
   renderList();
-  if (t.yt){
-    yt.src = 'https://www.youtube.com/embed/' + t.yt + '?autoplay=1';
-    statusEl.textContent = 'Now playing: ' + t.title + ' — JJ Bui, on YouTube.';
-  } else {
-    statusEl.textContent = 'This one is audio on From the Top — opening it in a new tab.';
-    window.open(t.url, '_blank');
-  }
+  yt.src = 'https://www.youtube.com/embed/' + t.yt + '?autoplay=1';
+  statusEl.textContent = 'Now playing: ' + t.title + ' — Lang Lang, on YouTube.';
 }
 
 document.getElementById('nextBtn').onclick = ()=> select((current+1)%TRACKS.length);
