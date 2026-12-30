@@ -48,10 +48,6 @@
   .tinfo span{color:var(--muted);font-size:13px}
   .tag{font-size:12px;color:var(--gold2);border:1px solid #4a3f1e;background:#241d0e;border-radius:999px;padding:4px 8px;white-space:nowrap}
   .tplay{width:44px;height:44px;flex:0 0 auto}
-  .spotify{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
-  .spotify h2{margin:0 0 6px;font-size:22px;font-weight:400}
-  .spotify p{color:var(--muted);font-family:Arial,sans-serif;margin:0 0 14px;line-height:1.6}
-  .spotify iframe{width:100%;height:380px;border:0;border-radius:12px}
   footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-family:Arial,sans-serif;font-size:13px;text-align:center;line-height:1.6}
   a{color:var(--gold2)}
   @media(max-width:560px){.cover{width:84px;height:84px;font-size:36px}.tag{display:none}}
@@ -90,11 +86,6 @@
     <div id="tracks"></div>
   </section>
 
-  <section class="spotify">
-    <h2>Keep listening — full songs on Spotify</h2>
-    <p>Spotify&rsquo;s &ldquo;The Sound of Jazz Saxophone&rdquo; playlist. Sign in to Spotify for full tracks.</p>
-    <iframe src="https://open.spotify.com/embed/playlist/4VrV2cOsoGbmH7IwsHfc7z?utm_source=generator" title="The Sound of Jazz Saxophone on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-  </section>
 </main>
 <footer>
   Audio: free recordings from the Internet Archive, <a href="https://archive.org/details/JazzClassics">archive.org/details/JazzClassics</a>. All songs belong to their artists and labels. The track list follows the saxophone classics in <a href="https://jazzsongs.org/jazz-songs-saxophone">jazzsongs.org — Saxophone Jazz Songs</a> and <a href="https://saxschoolonline.com/articles/famous-jazz-saxophone-songs-top-10/">Sax School — Famous Jazz Saxophone Songs</a>, using the free recordings available for each artist.
@@ -168,7 +159,7 @@ audio.addEventListener('timeupdate', ()=>{
   document.getElementById('cur').textContent = fmt(audio.currentTime);
   document.getElementById('dur').textContent = fmt(audio.duration || 0);
 });
-audio.addEventListener('error', ()=>{ statusEl.textContent = 'This recording did not load from the Internet Archive — try the next track, or the Spotify playlist below.'; });
+audio.addEventListener('error', ()=>{ statusEl.textContent = 'This recording did not load from the Internet Archive — try the next track.'; });
 document.getElementById('progress').onclick = (e)=>{
   const r = e.currentTarget.getBoundingClientRect();
   if (audio.duration) audio.currentTime = (e.clientX - r.left)/r.width * audio.duration;
