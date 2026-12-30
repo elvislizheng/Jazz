@@ -1,27 +1,27 @@
 # Jazz Saxophone
 
-A simple website with a player and a list of the most popular jazz saxophone songs of all time.
+A simple website with a player and a list of free jazz saxophone recordings.
 
-**Live site:** enable GitHub Pages in this repository's Settings → Pages → Branch: `main`, Folder: `/ (root)`. The site is a single static file, `index.html`.
+**Live site:** enable GitHub Pages in this repository's Settings → Pages → Branch: `main`, Folder: `/ (root)`. The site is a single static file, `index.html`. It is also deployed on Vercel from this repository.
 
 ## What's on it
 
-- A player at the top: play / pause, previous / next, progress bar.
-- A list of 12 essential jazz saxophone tracks:
-  1. Take Five — The Dave Brubeck Quartet (Paul Desmond, alto, 1959)
-  2. My Favorite Things — John Coltrane (soprano, 1961)
-  3. Giant Steps — John Coltrane (tenor, 1960)
-  4. Body and Soul — Coleman Hawkins (tenor, 1939)
-  5. So What — Miles Davis, with John Coltrane (tenor, 1959)
-  6. The Girl from Ipanema — Stan Getz (tenor, 1964)
-  7. Yardbird Suite — Charlie Parker (alto, 1946)
-  8. St. Thomas — Sonny Rollins (tenor, 1956)
-  9. Blue Train — John Coltrane (tenor, 1957)
-  10. Naima — John Coltrane (tenor, 1960)
-  11. A Love Supreme, Pt. I – Acknowledgement — John Coltrane (tenor, 1965)
-  12. Moanin' — Art Blakey (Jackie McLean, alto, 1958)
+- An elegant player at the top: round outline play / pause button (no solid yellow fill), previous / next, progress bar.
+- A list of 12 essential jazz saxophone tracks, all free to stream in full:
+  1. Body and Soul — Coleman Hawkins (tenor, 1939)
+  2. Ghost of a Chance — Lester Young (tenor, 1939)
+  3. Groovin' High — Charlie Parker (alto, 1945)
+  4. Out of This World — John Coltrane (tenor, 1962)
+  5. All Through the Night — Paul Desmond (alto, 1961)
+  6. Recorda Me — Joe Henderson (tenor, 1963)
+  7. Footprints — Wayne Shorter (tenor, 1966)
+  8. Five Will Get You Ten — Jackie McLean (alto, 1962)
+  9. Maple Leaf Rag — Sydney Bechet (soprano, 1932)
+  10. Singin' the Blues — Frankie Trumbauer (C-melody sax, 1927)
+  11. No Room for Squares — Hank Mobley (tenor, 1963)
+  12. Straight Life — Art Pepper (alto, 1957)
 - A Spotify embed ("The Sound of Jazz Saxophone") for full songs.
 
 ## How playback works
 
-Clicking a track loads a 30-second preview from the iTunes Search API (Apple Music) and plays it in the built-in player. Full songs are available via the Spotify playlist embed on the page. All songs belong to their artists and labels.
+No iTunes. Clicking a track plays the full free recording directly from the Internet Archive ("Jazz Classics" collection, https://archive.org/details/JazzClassics) in the built-in player. All songs belong to their artists and labels.
