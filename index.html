@@ -81,7 +81,7 @@
     </div>
     <div class="now-intro" id="nowIntro"></div>
     <p class="guide-label">听这首的讲解（中文语音）：</p>
-    <audio id="guideAudio" controls preload="none" src="audio/lang-lang-1-la-campanella.mp3"></audio>
+    <audio id="guideAudio" controls preload="none" ></audio>
   </section>
 
   <section class="list">
@@ -102,22 +102,32 @@
 
 <script>
 const TRACKS = [
-  {title:"La Campanella《钟》", artist:"Liszt / Paganini 李斯特", detail:"独奏 · 最出名的炫技返场曲", tag:"YouTube", yt:"I1N_vnTmpiE", audio:"audio/lang-lang-1-la-campanella.mp3",
+  {title:"La Campanella《钟》", artist:"Liszt / Paganini 李斯特", detail:"独奏 · 最出名的炫技返场曲", tag:"YouTube", yt:"I1N_vnTmpiE", audio:"audio/lang-lang-1-la-campanella.b64",
    intro:"<b>这是什么：</b>“Campanella”是意大利语“小铃铛”。李斯特听到小提琴家帕格尼尼的演奏后，把他小提琴协奏曲里的一个旋律改写成了钢琴曲，整首曲子都在模仿一只小铃铛的声音。<br><b>听什么：</b>① 开头就注意那个反复出现的高音，像“叮、叮、叮”的小铃铛，整首曲子它一直在响；② 右手要在键盘上大幅度跳来跳去，一会儿在低音弹旋律，一会儿跳到高音敲铃铛，听听他跳得有多快多准；③ 中间越来越华丽，像在闪光，最后越来越响、越来越快，用大和弦收尾。"},
-  {title:"Nocturne, Op. 9 No. 1 夜曲", artist:"Chopin 肖邦", detail:"与 Gina Alice Redlinger 合奏", tag:"YouTube", yt:"8uwbV5CfdCQ", audio:"audio/lang-lang-2-nocturne.mp3",
+  {title:"Nocturne, Op. 9 No. 1 夜曲", artist:"Chopin 肖邦", detail:"与 Gina Alice Redlinger 合奏", tag:"YouTube", yt:"8uwbV5CfdCQ", audio:"audio/lang-lang-2-nocturne.b64",
    intro:"<b>这是什么：</b>“夜曲”就是夜晚的歌，是肖邦最温柔的一种曲子，像一个人在夜里轻轻唱歌、说心里话。这首是降B小调，带一点忧伤，但很美。<br><b>听什么：</b>① 右手那条长长的旋律，像唱歌一样连绵不断，注意它哪里停顿、哪里叹气；② 左手像水波一样轻轻流动，托着旋律走；③ 中间情绪会激动一点，像心里话说重了，然后又回到安静；④ 这是两位钢琴家合奏，听听两个人怎么配合，一个唱、一个和。"},
-  {title:"Piano Concerto No. 2 in C Minor 第二钢琴协奏曲", artist:"Rachmaninoff 拉赫玛尼诺夫", detail:"钢琴 + 乐队 · 完整演奏", tag:"YouTube", yt:"e-x01ddG0x4", audio:"audio/lang-lang-3-rachmaninoff.mp3",
+  {title:"Piano Concerto No. 2 in C Minor 第二钢琴协奏曲", artist:"Rachmaninoff 拉赫玛尼诺夫", detail:"钢琴 + 乐队 · 完整演奏", tag:"YouTube", yt:"e-x01ddG0x4", audio:"audio/lang-lang-3-rachmaninoff.b64",
    intro:"<b>这是什么：</b>“钢琴协奏曲”就是钢琴和整个乐队一起演奏，像主角和合唱团对话。这是拉赫玛尼诺夫最出名的协奏曲，感情特别浓烈、浪漫，很多人第一次听古典音乐就是从它开始的。<br><b>听什么：</b>① 开头钢琴一串琶音，像潮水一样慢慢涨起来，乐队再接过宏大的主题；② 注意钢琴和乐队轮流“说话”：钢琴说一句，乐队回一句；③ 第二乐章的旋律最有名，温柔得像电影主题曲（后来被改成流行歌《All By Myself》）；④ 第三乐章热烈奔放，听情绪怎么从低到高，最后爆发出来。"},
-  {title:"Piano Concerto No. 24 in C Minor 第24钢琴协奏曲", artist:"Mozart 莫扎特", detail:"乐队协奏 · 莫扎特少有的小调协奏曲", tag:"YouTube", yt:"f-k_qnmMDxg", audio:"audio/lang-lang-4-mozart-concerto.mp3",
+  {title:"Piano Concerto No. 24 in C Minor 第24钢琴协奏曲", artist:"Mozart 莫扎特", detail:"乐队协奏 · 莫扎特少有的小调协奏曲", tag:"YouTube", yt:"f-k_qnmMDxg", audio:"audio/lang-lang-4-mozart-concerto.b64",
    intro:"<b>这是什么：</b>莫扎特的音乐大多阳光明亮，但这首是少有的“小调”协奏曲，比较严肃、戏剧性，像一场暴风雨里的对话。莫扎特一共写了27首钢琴协奏曲，这是其中最深沉的一首。<br><b>听什么：</b>① 开头乐队奏出阴沉的主题，钢琴轻轻进来，像在黑暗里说话；② 注意“明暗对比”：乐队重、钢琴轻，紧张和温柔轮流出现；③ 同一个主题会在钢琴和乐队之间传来传去，每次回来都换了一件衣服；④ 最后一个乐章是变奏，一个旋律变出很多花样，听听你能认出几次。"},
-  {title:"Étude, Op. 10 No. 5《黑键练习曲》", artist:"Chopin 肖邦", detail:"用橙子弹的黑键练习曲", tag:"YouTube", yt:"oiziGLe1jBw", audio:"audio/lang-lang-5-black-keys.mp3",
+  {title:"Étude, Op. 10 No. 5《黑键练习曲》", artist:"Chopin 肖邦", detail:"用橙子弹的黑键练习曲", tag:"YouTube", yt:"oiziGLe1jBw", audio:"audio/lang-lang-5-black-keys.b64",
    intro:"<b>这是什么：</b>“练习曲”本来是练技术的，但肖邦把它写成了真正的音乐。这首的右手几乎只弹黑键，所以叫“黑键练习曲”，听起来轻快得像蝴蝶、像流水。<br><b>听什么：</b>① 右手像一阵风一样快速闪过黑键，轻快不停，左手稳稳的和弦在下面托着；② 这个视频很有名：郎朗用一个橙子滚过黑键来弹右手——因为黑键高、成组排列，橙子滚过去就能碰到对的音，正好证明这首曲子右手全在黑键上；③ 别只看热闹，也听听橙子弹出来的旋律是不是还很清楚、很连贯。"},
-  {title:"Sonata in D for Piano Four-Hands D大调四手联弹奏鸣曲", artist:"Mozart 莫扎特", detail:"与 Daniel Barenboim 巴伦博伊姆合奏", tag:"YouTube", yt:"l1D5jTPKVL8", audio:"audio/lang-lang-6-four-hands.mp3",
+  {title:"Sonata in D for Piano Four-Hands D大调四手联弹奏鸣曲", artist:"Mozart 莫扎特", detail:"与 Daniel Barenboim 巴伦博伊姆合奏", tag:"YouTube", yt:"l1D5jTPKVL8", audio:"audio/lang-lang-6-four-hands.b64",
    intro:"<b>这是什么：</b>“四手联弹”就是两个人坐在一架钢琴前，一个弹高音、一个弹低音，像两个人一起讲故事。这首莫扎特的奏鸣曲明亮、优雅，像在跳舞。<br><b>听什么：</b>① 两个人怎么配合：谁领头、谁跟随，节奏整齐得像一个人弹的；② 高音像唱歌，低音像走路、跳舞的步子，听听两只手怎么分工；③ 这是两代钢琴大师的合作，郎朗和巴伦博伊姆，看他们的手在键盘上怎么“让位”、怎么不打架，也是一种享受。"}
 ];
 const yt = document.getElementById('yt');
 const statusEl = document.getElementById('status');
 let current = 0;
+
+
+function loadAudio(el, url){
+  fetch(url).then(function(r){return r.text();}).then(function(b64){
+    var bin = atob(b64.trim());
+    var bytes = new Uint8Array(bin.length);
+    for (var i=0;i<bin.length;i++){ bytes[i]=bin.charCodeAt(i); }
+    el.src = URL.createObjectURL(new Blob([bytes], {type:'audio/mpeg'}));
+  }).catch(function(){ el.setAttribute('data-error','1'); });
+}
 
 function renderList(){
   const box = document.getElementById('tracks');
@@ -130,7 +140,7 @@ function renderList(){
     card.querySelector('.tinfo span').textContent = t.artist + ' · ' + t.detail;
     card.querySelector('.tag').textContent = t.tag;
     card.querySelector('.intro').innerHTML = t.intro;
-    card.querySelector('audio').src = t.audio;
+    loadAudio(card.querySelector('audio'), t.audio);
     card.querySelector('.track').onclick = ()=> select(i);
     box.appendChild(card);
   });
@@ -143,7 +153,7 @@ function select(i){
   document.getElementById('nowArtist').textContent = t.artist + ' · ' + t.detail;
   document.getElementById('nowTag').textContent = 'YouTube · free to watch';
   document.getElementById('nowIntro').innerHTML = t.intro;
-  document.getElementById('guideAudio').src = t.audio;
+  loadAudio(document.getElementById('guideAudio'), t.audio);
   renderList();
   yt.src = 'https://www.youtube.com/embed/' + t.yt + '?autoplay=1';
   statusEl.textContent = '正在播放：' + t.title + ' — 郎朗，YouTube。';
@@ -152,6 +162,7 @@ function select(i){
 document.getElementById('nextBtn').onclick = ()=> select((current+1)%TRACKS.length);
 document.getElementById('prevBtn').onclick = ()=> select((current-1+TRACKS.length)%TRACKS.length);
 document.getElementById('nowIntro').innerHTML = TRACKS[0].intro;
+loadAudio(document.getElementById('guideAudio'), TRACKS[0].audio);
 renderList();
 </script>
 </body>
